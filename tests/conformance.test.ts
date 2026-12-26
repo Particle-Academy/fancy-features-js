@@ -44,7 +44,7 @@ const SUITE = "shared/feature-entitlement";
  */
 
 /** Moved deliberately, never automatically. A pin that follows disk asserts nothing. */
-const PINNED_SUITE_VERSION = "0.70.0";
+const PINNED_SUITE_VERSION = "0.71.0";
 
 /** Dispatch one case to the implementation under test. */
 function runCase(c: ConformanceCase): unknown {
